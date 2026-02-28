@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-labelledby="title desc">
+  <title id="title">Lavender Essential Oil</title>
+  <desc id="desc">Lavender-themed card for essential oil.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0ecfa"/>
+      <stop offset="100%" stop-color="#c9b8ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#g)"/>
+  <circle cx="503" cy="82" r="57" fill="#8667c6" opacity="0.35"/>
+  <path d="M248 288 C248 240, 282 220, 282 178 C282 146, 266 136, 266 106" stroke="#6d4cab" stroke-width="8" fill="none"/>
+  <path d="M304 292 C304 246, 332 220, 332 181 C332 150, 316 138, 316 109" stroke="#7b5cc0" stroke-width="8" fill="none"/>
+  <ellipse cx="266" cy="102" rx="20" ry="28" fill="#6d4cab"/>
+  <ellipse cx="316" cy="104" rx="20" ry="28" fill="#7b5cc0"/>
+  <text x="40" y="74" font-size="34" font-family="Arial, sans-serif" fill="#433067" font-weight="700">Lavender Essential Oil</text>
+</svg>

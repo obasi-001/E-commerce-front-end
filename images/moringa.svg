@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-labelledby="title desc">
+  <title id="title">Moringa Powder</title>
+  <desc id="desc">Green gradient card for moringa powder product.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dff3df"/>
+      <stop offset="100%" stop-color="#92c99c"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#g)"/>
+  <circle cx="500" cy="78" r="62" fill="#7bb488" opacity="0.55"/>
+  <path d="M120 246 C160 170, 230 160, 280 216 C242 246, 183 265, 120 246 Z" fill="#4d8a60"/>
+  <text x="40" y="74" font-size="34" font-family="Arial, sans-serif" fill="#1e3a29" font-weight="700">Moringa Powder</text>
+</svg>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obasi Haven | Natural Wellness Essentials</title>
+    <meta name="description" content="Shop premium Obasi products for daily wellness. Explore teas, oils, powders, and supplements.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body data-page="home">
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg container py-3" aria-label="Primary navigation">
+            <a class="navbar-brand brand-name" href="./indext.html">Obasi Haven</a>
+
+            <ul class="navbar-nav ms-auto gap-lg-3 d-none d-lg-flex">
+                <li class="nav-item"><a class="nav-link active" aria-current="page" href="./indext.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="./shop.html">Shop</a></li>
+                <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link" href="./checkout.html">Checkout</a></li>
+            </ul>
+
+            <a class="cart-indicator ms-auto ms-lg-3" href="./cart.html" aria-label="Open cart">
+                <i class="bi bi-bag-heart-fill" aria-hidden="true"></i>
+                <span class="cart-count-pill" data-cart-count>0</span>
+            </a>
+
+            <button class="navbar-toggler d-lg-none ms-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="offcanvas offcanvas-end d-lg-none" tabindex="-1" id="navMenu" aria-labelledby="navMenuLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title brand-name" id="navMenuLabel">Obasi Haven</h5>
+                    <button type="button" class="mobile-close-btn" data-bs-dismiss="offcanvas" aria-label="Close navigation">X</button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav mobile-nav-list">
+                        <li class="nav-item"><a class="nav-link" href="./indext.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./shop.html">Shop</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./checkout.html">Checkout</a></li>
+                        <li class="nav-item mt-2">
+                            <a class="btn btn-success btn-sm" href="./cart.html">
+                                Cart (<span data-cart-count>0</span>)
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="container hero-content">
+                <div class="hero-copy">
+                    <p class="eyebrow">Plant-Powered Wellness</p>
+                    <h1>Obasi care designed for modern daily life.</h1>
+                    <p class="lead-copy">
+                        Thoughtfully sourced botanicals, crafted for balance, calm, and vitality.
+                        Explore a clean lineup of teas, powders, oils, and extracts.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="./shop.html" class="btn btn-success btn-lg">Start Shopping</a>
+                        <a href="./contact.html" class="btn btn-outline-success btn-lg">Talk to an Expert</a>
+                    </div>
+                </div>
+                <aside class="hero-note" aria-label="Highlights">
+                    <h2>Why customers stay with us</h2>
+                    <ul>
+                        <li>Ethically sourced, lab-screened herbs</li>
+                        <li>No synthetic fillers or artificial flavors</li>
+                        <li>Fast, trackable shipping and support</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section class="container section-space">
+            <div class="section-head">
+                <h2>Featured Products</h2>
+                <p>Bestsellers selected for daily routines and long-term consistency.</p>
+            </div>
+            <div id="featured-products" class="product-grid" aria-live="polite"></div>
+        </section>
+
+        <section class="story-band">
+            <div class="container">
+                <p class="eyebrow mb-2">Our Promise</p>
+                <h2>Rooted in tradition, refined by modern quality standards.</h2>
+                <p class="mb-0">
+                    Every batch is curated from trusted growers and checked for purity, so you can build healthier rituals with confidence.
+                </p>
+            </div>
+        </section>
+
+        <section class="container section-space">
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <i class="bi bi-shield-check" aria-hidden="true"></i>
+                    <h3>Quality First</h3>
+                    <p>Ingredient traceability and consistent testing across batches.</p>
+                </article>
+                <article class="feature-card">
+                    <i class="bi bi-truck" aria-hidden="true"></i>
+                    <h3>Reliable Delivery</h3>
+                    <p>Fast shipping with transparent updates from checkout to doorstep.</p>
+                </article>
+                <article class="feature-card">
+                    <i class="bi bi-chat-square-text" aria-hidden="true"></i>
+                    <h3>Real Support</h3>
+                    <p>Get practical guidance for product usage and routine building.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="container section-space pt-0">
+            <div class="newsletter-card">
+                <div>
+                    <p class="eyebrow mb-2">Wellness Updates</p>
+                    <h2>Get practical Obasi tips and product drops.</h2>
+                </div>
+                <form id="newsletter-form" class="row g-2 align-items-start mt-2" novalidate>
+                    <div class="col-md-8">
+                        <label for="newsletterEmail" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="newsletterEmail" placeholder="name@example.com" autocomplete="email">
+                        <p class="field-error" data-error-for="newsletterEmail"></p>
+                    </div>
+                    <div class="col-md-4 d-grid">
+                        <label class="form-label d-none d-md-block">&nbsp;</label>
+                        <button type="submit" class="btn btn-success">Subscribe</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-layout">
+            <p class="mb-0">Copyright <span data-year></span> Obasi Haven. All rights reserved.</p>
+            <nav aria-label="Footer">
+                <a href="./shop.html">Shop</a>
+                <a href="./cart.html">Cart</a>
+                <a href="./checkout.html">Checkout</a>
+                <a href="./contact.html">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <div id="app-toast-container" class="toast-container-custom" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./commerce.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-labelledby="title desc">
+  <title id="title">Neem Capsules</title>
+  <desc id="desc">Capsule-themed card for neem product.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e7f1e7"/>
+      <stop offset="100%" stop-color="#b3d0b1"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#g)"/>
+  <circle cx="506" cy="82" r="57" fill="#5e9463" opacity="0.42"/>
+  <rect x="182" y="182" width="76" height="130" rx="38" fill="#4a7f4f"/>
+  <rect x="262" y="182" width="76" height="130" rx="38" fill="#2f6f45"/>
+  <text x="40" y="74" font-size="34" font-family="Arial, sans-serif" fill="#1f3f2b" font-weight="700">Neem Capsules</text>
+</svg>

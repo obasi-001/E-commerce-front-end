@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-labelledby="title desc">
+  <title id="title">Tulsi Herbal Tea</title>
+  <desc id="desc">Tea-themed card for tulsi herbal tea product.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5efe1"/>
+      <stop offset="100%" stop-color="#d7be86"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#g)"/>
+  <circle cx="505" cy="84" r="58" fill="#b18633" opacity="0.38"/>
+  <rect x="152" y="183" width="210" height="92" rx="10" fill="#7f5b25"/>
+  <path d="M362 212 C404 205, 414 252, 366 247" fill="none" stroke="#7f5b25" stroke-width="14" stroke-linecap="round"/>
+  <text x="40" y="74" font-size="34" font-family="Arial, sans-serif" fill="#3e2a0f" font-weight="700">Tulsi Herbal Tea</text>
+</svg>
+
